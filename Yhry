@@ -1,0 +1,19 @@
+TG-Mapper-Lite/
+├── settings.gradle
+├── build.gradle
+└── app/
+    ├── build.gradle
+    └── src/
+        └── main/
+            ├── AndroidManifest.xml
+            ├── java/
+            │   └── com/
+            │       └── tgmapper/
+            │           └── lite/
+            │               ├── MainActivity.java
+            │               └── KeyMapperService.java
+            └── res/
+                ├── xml/
+                │   └── mapper_service.xml
+                └── values/
+                    └── strings.xml
